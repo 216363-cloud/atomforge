@@ -2,7 +2,7 @@
 
 An interactive 3D molecule viewer and builder that runs entirely in your browser. No install, no sign-up, just open and play.
 
-**[Try it live →](https://216363-cloud.github.io/)**
+**[Try it live →](https://216363-cloud.github.io/atomforge/)**
 
 ## What it does
 
